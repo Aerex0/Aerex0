@@ -9,9 +9,7 @@
 - **GPT-2: Language Models are Unsupervised Multitask Learners** (Radford et al., 2019) → [scorched-gpt2](https://github.com/Aerex0/scorched-gpt2)
 - **GPT-3: Language Models are Few-Shot Learners** (Brown et al., 2020) → [scorched-gpt3](https://github.com/Aerex0/scorched-gpt3)
 
-
-## Other projects
-
+<!-- ## Other projects -->
 
 ## Get in touch
 
